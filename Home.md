@@ -34,7 +34,10 @@ If we apply the rules learned in Scenario B to recognise high level fluents in S
 
 
 
-However, if we apply the rules learned in Scenario A to recognise high level fluents in Scenario B we obtain
+However, if we apply the rules learned in Scenario A to recognise high level fluents in Scenario B we obtain:
+
+
+
 3.- real_fluent_graph.pdf: a graph that shows the low-level fluents (in black) and high-level fluents (blue) contained in the narrative and the examples provided in scenario B.
 
 4.- real_fluent_graph_detect.pdf: a graph that shows the vertical bands that are the temporal windows for the initiatesF/2 (the left one in each high-level fluent) and for the terminatesF/2 (the right one in each high-level fluent) obtained from the rules learned in scenario A.
