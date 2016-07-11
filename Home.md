@@ -11,6 +11,8 @@ The files that can be found in this entry are the code in XHAIL used in the expe
 Besides, it can be also find graphs that show the events and fluents presents in the narrative of the examples. The experiments shown in this entry are wide than the ones explained in the paper sent to ILP 2016. The paper only contains the experiments with the tool _i1_ during the first clip_object sequence. However, this entry shows the experiments done with both tools (_i1_ and _i2_) in a complete sequence: the tool _i1_ takes one bead from bin _g1_ and leaves it in the second bin _g2_ and, then, the second tool _i2_ takes that bead from the second bin _g2_ and leaves it in the first bin. This full sequence can be observed as high-level fluents in blue in the graphs real_fluent_graph.pdf (for scene A) and synthetic_fluents.pdf (for scene B).
 
 
+
+
 3.- real_fluent_graph.pdf: a graph that shows the low-level fluents (in black) and high-level fluents (blue) contained in the narrative and the examples provided in scenario B.
 
 4.- real_fluent_graph_detect.pdf: a graph that shows the vertical bands that are the temporal windows for the initiatesF/2 (the left one in each high-level fluent) and for the terminatesF/2 (the right one in each high-level fluent) obtained from the rules learned in scenario A.
