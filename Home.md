@@ -32,7 +32,7 @@ On the other hand, from Scenario B, the knowledge acquisition process learned th
 
 If we apply the rules learned in Scenario B to recognise high level fluents in Scenario A we obtain:
 
-
+![Scenario A with band detection](https://github.com/cmonserr/SUPERVASION/blob/master/figures/Scenario_A_detect.png)
 
 However, if we apply the rules learned in Scenario A to recognise high level fluents in Scenario B we obtain:
 
