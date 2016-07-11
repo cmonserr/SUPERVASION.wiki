@@ -16,6 +16,25 @@ _Figure 1.- Low-level (in black) and high-level (in blue) fluents of Scenario A.
 ![Fluents in Scenario B](https://github.com/cmonserr/SUPERVASION/blob/master/figures/Scenario_B.png)
 _Figure 2.- Low-level (in black) and high-level (in blue) fluents of Scenario B._
 
+From Scenario A, the knowledge acquisition process learned the initiatesF/2 and terminatesF/2 as:
+
+    initiatesF(clip_object(i1,o1),V1):-holdsAt(in5(i1,g1),V1),time(V1).
+    terminatesF(clip_object(i1,o1),V1):-holdsAt(in5(i1,g2),V1),time(V1).
+    initiatesF(clip_object(i2,o1),V1):-holdsAt(in5(i1,g2),V1),holdsAt(in5(i2,g2),V1),time(V1).
+    terminatesF(clip_object(i2,o1),V1):-holdsAt(in5(i2,g1),V1),time(V1).
+
+On the other hand, from Scenario B, the knowledge acquisition process learned the initiatesF/2 and terminatesF/2 of the high-level fluents as:
+
+    initiatesF(clip_object(i1,o1),V1):-holdsAt(in5(i1,g1),V1),time(V1).
+    terminatesF(clip_object(i1,o1),V1):-holdsAt(in5(i1,g2),V1),time(V1).
+    initiatesF(clip_object(i2,o1),V1):-holdsAt(in5(i2,g2),V1),time(V1).
+    terminatesF(clip_object(i2,o1),V1):-holdsAt(in5(i2,g1),V1),time(V1).
+
+If we apply the rules learned in Scenario B to recognise high level fluents in Scenario A we obtain:
+
+
+
+However, if we apply the rules learned in Scenario A to recognise high level fluents in Scenario B we obtain
 3.- real_fluent_graph.pdf: a graph that shows the low-level fluents (in black) and high-level fluents (blue) contained in the narrative and the examples provided in scenario B.
 
 4.- real_fluent_graph_detect.pdf: a graph that shows the vertical bands that are the temporal windows for the initiatesF/2 (the left one in each high-level fluent) and for the terminatesF/2 (the right one in each high-level fluent) obtained from the rules learned in scenario A.
