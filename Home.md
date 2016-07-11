@@ -8,12 +8,13 @@ The files that can be found in this entry are the code in XHAIL used in the expe
 * fifteenth_approx.lp: that contains the XHAIL code of the scenario B.
 * real_events.pdf: a graph that shows the low-level events contained in the narrative of the scenario B.
 
-Besides, it can be also find graphs that show the events and fluents presents in the narrative of the examples. The experiments shown in this entry are wide than the ones explained in the paper sent to ILP 2016. The paper only contains the experiments with the tool _i1_ during the first clip_object sequence. However, this entry shows the experiments done with both tools (_i1_ and _i2_) in a complete sequence: the tool _i1_ takes one bead from bin _g1_ and leaves it in the second bin _g2_ and, then, the second tool _i2_ takes that bead from the second bin _g2_ and leaves it in the first bin. This full sequence can be observed as high-level fluents in blue in the graphs real_fluent_graph.pdf (for scene A) and synthetic_fluents.pdf (for scene B).
+Besides, it can be also find graphs that show the events and fluents presents in the narrative of the examples. The experiments shown in this entry are wide than the ones explained in the paper sent to ILP 2016. The paper only contains the experiments with the tool _i1_ during the first clip_object sequence. However, this entry shows the experiments done with both tools (_i1_ and _i2_) in a complete sequence: the tool _i1_ takes one bead from bin _g1_ and leaves it in the second bin _g2_ and, then, the second tool _i2_ takes that bead from the second bin _g2_ and leaves it in the first bin. This full sequence can be observed as high-level fluents in blue in the graphs real_fluent_graph.pdf (for Scenario A -see Figure 1-) and synthetic_fluents.pdf (for Scenario B -see Figure 2-).
 
 ![Fluents in scenario A](https://github.com/cmonserr/SUPERVASION/blob/master/figures/Scenario_A.png)
 _Figure 1.- Low-level (in black) and high-level (in blue) fluents of Scenario A._
 
-
+![Fluents in Scenario B](https://github.com/cmonserr/SUPERVASION/blob/master/figures/Scenario_B.png)
+_Figure 2.- Low-level (in black) and high-level (in blue) fluents of Scenario B._
 
 3.- real_fluent_graph.pdf: a graph that shows the low-level fluents (in black) and high-level fluents (blue) contained in the narrative and the examples provided in scenario B.
 
