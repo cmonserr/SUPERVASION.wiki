@@ -8,7 +8,7 @@ The files that can be found in this entry are the code in XHAIL used in the expe
 * fifteenth_approx.lp: that contains the XHAIL code of the scenario B.
 * real_events.pdf: a graph that shows the low-level events contained in the narrative of the scenario B.
 
-Besides, it can be also find the graph that show the events and fluents presents in the narrative of the examples. The experiments shown in this entry are wide than the ones explained in the paper sent to ILP 2016. The paper only contains the experiments with the tool i1 during the first clip_object sequence. 
+Besides, it can be also find graphs that show the events and fluents presents in the narrative of the examples. The experiments shown in this entry are wide than the ones explained in the paper sent to ILP 2016. The paper only contains the experiments with the tool _i1_ during the first clip_object sequence. However, this entry shows the experiments done with both tools (_i1_ and _i2_). 
 
 3.- real_fluent_graph.pdf: a graph that shows the low-level fluents (in black) and high-level fluents (blue) contained in the narrative and the examples provided in scenario B.
 
