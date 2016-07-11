@@ -36,7 +36,7 @@ If we apply the rules learned in Scenario B to recognise high level fluents in S
 
 However, if we apply the rules learned in Scenario A to recognise high level fluents in Scenario B we obtain:
 
-
+![Scenario B with band detection](https://github.com/cmonserr/SUPERVASION/blob/master/figures/Scenario_B_detect.png)
 
 3.- real_fluent_graph.pdf: a graph that shows the low-level fluents (in black) and high-level fluents (blue) contained in the narrative and the examples provided in scenario B.
 
