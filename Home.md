@@ -3,11 +3,12 @@
 
 In this GitHub entry, we present some features related to the work sent to the ILP congress (26th International Conference on Inductive Logic Programming) that holds in London in September of 2016. This entry shows some of the experiments not included in the paper because of the lack of space. Besides, we have included the Narrative used in the experiments as well as the code in XHAIL used for the experiments.
 
-The files that can be found in this entry are:
+The files that can be found in this entry are the code in XHAIL used in the experiments: 
 
-1.- fifteenth_approx.lp: that contains the XHAIL code of the scenario B.
+* fifteenth_approx.lp: that contains the XHAIL code of the scenario B.
+* real_events.pdf: a graph that shows the low-level events contained in the narrative of the scenario B.
 
-2.- real_events.pdf: a graph that shows the low-level events contained in the narrative of the scenario B.
+Besides, it can be also find the graph that show the events and fluents presents in the narrative of the examples. The experiments shown in this entry are wide than the ones explained in the paper sent to ILP 2016. The paper only contains the experiments with the tool i1 during the first clip_object sequence. 
 
 3.- real_fluent_graph.pdf: a graph that shows the low-level fluents (in black) and high-level fluents (blue) contained in the narrative and the examples provided in scenario B.
 
