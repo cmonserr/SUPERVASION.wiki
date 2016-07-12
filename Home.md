@@ -40,7 +40,7 @@ _Figure 3.- Initial and ending points of the fluent clip object/2. As can be see
 However, if we apply the rules learned in Scenario A to recognise high level fluents in Scenario B we obtain:
 
 ![Scenario B with band detection](https://github.com/cmonserr/SUPERVASION/blob/master/figures/Scenario_B_detect.png)
-_Figure 4.- Initial and ending points of the fluent clip object/2. As can be seen, one InitiatesF/2 does not have a temporal window associated._
+_Figure 4.- Initial and ending points of the fluent clip object/2. As can be seen, one InitiatesF/2 has not got associated any temporal window._
 
 As Figure 4 shows, the initiatesF(clip_object(i2,o1),T) is not detected in Scenario B using the knowledge acquired in Scenario A. This is because the initiatesF/2 learned in Scenario A requieres that the tool _i1_ is present in bin _g2_ (in5(i1,g2)) meanwhile tool _i2_ is picking up the bead _o1_ from the bin _g2_. Something that does not happen in Scenario B where the execution is "cleaner". Asked the expert on the subject, they assert that this circumstance is not usual (this happens because in the Scenario A tool _i1_ is helping tool _i2_ to pick up the bead). If we remove the mentioned requirement, the new learned rules are:
 
