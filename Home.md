@@ -59,4 +59,4 @@ In addition, the rules modified by the experts are very similar to the rules lea
     terminatesF(clip_object(V1,V2,V3,V4),V5):-holdsAt(in5(V1,V4),V5), instrument(V1), 
          targetf(V4), time(V5).
 
-These are the rules that can be obtained if we take all the examples together and try to learn general rules for initiatesF/2 and terminatesF/2 using XHAIL. To do that, it is compulsory the use of weights in the hypothesis bias in order to avoid that the overfitting to the examples that prevents obtaining an answer.
+These are the rules that can be obtained if we take all the examples together and try to learn general rules for initiatesF/2 and terminatesF/2 using XHAIL. To do that, it is compulsory the use of weights in the hypothesis bias in order to avoid the overfitting to the examples that prevents obtaining an answer.
