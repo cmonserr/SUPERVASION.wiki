@@ -35,12 +35,12 @@ On the other hand, from Scenario B, the knowledge acquisition process learned th
 If we apply the rules learned in Scenario B to recognise high level fluents in Scenario A we obtain:
 
 ![Scenario A with band detection](https://github.com/cmonserr/SUPERVASION/blob/master/figures/Scenario_A_detect.png)
-_Figure 3.- Initial and ending points of the fluent clip object/2. As can be seen, the InitiatesF/2 and TerminatesF/2 are inside of the corresponding temporal windows (vertical bands)._
+_Figure 3.- Initial and ending points of the fluent clip object/2. As can be seen, the InitiatesF/2 and TerminatesF/2 are inside of the corresponding temporal windows (vertical red bars)._
 
 However, if we apply the rules learned in Scenario A to recognise high level fluents in Scenario B we obtain:
 
 ![Scenario B with band detection](https://github.com/cmonserr/SUPERVASION/blob/master/figures/Scenario_B_detect.png)
-_Figure 4.- Initial and ending points of the fluent clip object/2. As can be seen, one InitiatesF/2 has not got associated any temporal window._
+_Figure 4.- Initial and ending points of the fluent clip object/2 (vertical red bars). As can be seen, one InitiatesF/2 has not got associated any temporal window._
 
 As Figure 4 shows, the initiatesF(clip_object(i2,o1),T) is not detected in Scenario B using the knowledge acquired in Scenario A. This is because the initiatesF/2 learned in Scenario A requieres that the tool _i1_ is present in bin _g2_ (in5(i1,g2)) meanwhile tool _i2_ is picking up the bead _o1_ from the bin _g2_. Something that does not happen in Scenario B where the execution is "cleaner". Asked the expert on the subject, they assert that this circumstance is not usual (this happens because in the Scenario A tool _i1_ is helping tool _i2_ to pick up the bead). If we remove the mentioned requirement, the new learned rules are:
 
@@ -50,7 +50,7 @@ As Figure 4 shows, the initiatesF(clip_object(i2,o1),T) is not detected in Scena
 If we apply these new rules learned from Scenario A to detect high-level fluentes in the Scenario B, we obtain:
 
 ![Scenario B with band detection and acquired knowledge supervised by experts](https://github.com/cmonserr/SUPERVASION/blob/master/figures/Scenario_B_detect_modif.png)
-_Figure 5.- Initial and ending points of the fluent clip object/2. This are the same graph as the one shown in Figure 4. Nevertheless, in this case, the acquired knowledge modified by the experts are used instead. As can be seen, both endings of the high-level fluents clip_object/2 are detected (they are inside of the corresponding temporal windows)._
+_Figure 5.- Initial and ending points of the fluent clip object/2. This are the same graph as the one shown in Figure 4. Nevertheless, in this case, the acquired knowledge modified by the experts are used instead. As can be seen, both endings of the high-level fluents clip_object/2 are detected: they are inside of the corresponding temporal windows._
 
 In addition, the rules modified by the experts are very similar to the rules learned by the system in the Scenario B. In fact, they can be generalised as:
 
@@ -59,4 +59,4 @@ In addition, the rules modified by the experts are very similar to the rules lea
     terminatesF(clip_object(V1,V2,V3,V4),V5):-holdsAt(in5(V1,V4),V5), instrument(V1), 
          targetf(V4), time(V5).
 
-These are the rules that can be obtained if we take all the examples together and try to learn general rules for initiatesF/2 and terminatesF/2 using XHAIL. To do that, it is compulsory the use of weights in the hypothesis bias in order to avoid that the overfitting to the examples prevents obtaining an answer.
+These are the rules that can be obtained if we take all the examples together and try to learn general rules for initiatesF/2 and terminatesF/2 using XHAIL. To do that, it is compulsory the use of weights in the hypothesis bias in order to avoid that the overfitting to the examples that prevents obtaining an answer.
