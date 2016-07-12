@@ -35,7 +35,7 @@ On the other hand, from Scenario B, the knowledge acquisition process learned th
 If we apply the rules learned in Scenario B to recognise high level fluents in Scenario A we obtain:
 
 ![Scenario A with band detection](https://github.com/cmonserr/SUPERVASION/blob/master/figures/Scenario_A_detect.png)
-_Figure 3.- Initial and ending points of the fluent clip object/2. As can be seen, the InitiatesF/2 and TerminatesF/2 are inside of the corresponding temporal windows._
+_Figure 3.- Initial and ending points of the fluent clip object/2. As can be seen, the InitiatesF/2 and TerminatesF/2 are inside of the corresponding temporal windows (vertical bands)._
 
 However, if we apply the rules learned in Scenario A to recognise high level fluents in Scenario B we obtain:
 
@@ -49,6 +49,8 @@ As Figure 4 shows, the initiatesF(clip_object(i2,o1),T) is not detected in Scena
 
 If we apply these new rules learned from Scenario A to detect high-level fluentes in the Scenario B, we obtain:
 
+![Scenario B with band detection and acquired knowledge supervised by experts](https://github.com/cmonserr/SUPERVASION/blob/master/figures/Scenario_B_detect_modif.png)
+_Figure 5.- Initial and ending points of the fluent clip object/2. This are the same graph as the one shown in Figure 4. Nevertheless, in this case, the acquired knowledge modified by the experts are used instead. As can be seen, both endings of the high-level fluents clip_object/2 are detected (they are inside of the corresponding temporal windows)._
 
 
 3.- real_fluent_graph.pdf: a graph that shows the low-level fluents (in black) and high-level fluents (blue) contained in the narrative and the examples provided in scenario B.
