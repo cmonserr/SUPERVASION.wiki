@@ -1,12 +1,14 @@
 # SUPERVASION
 ## Knowledge Acquisition by Abduction for Skills Monitoring: Application to Surgical Skills
 
-In this GitHub entry, we present some features related to the work sent to the ILP congress (26th International Conference on Inductive Logic Programming) that holds in London in September of 2016. This entry shows some of the experiments not included in the paper because of the lack of space. Besides, we have included the Narrative used in the experiments as well as the code in XHAIL used for the experiments.
+In this GitHub entry, we present some features related to the work sent to the ILP congress (26th International Conference on Inductive Logic Programming) that holds in London in September of 2016. This entry shows some of the experiments not included in the paper because of the lack of space. Besides, we have included the Narrative used in the experiments as well as the code in XHAIL used in the experiments.
 
-The files that can be found in this entry are the code in XHAIL used in the experiments: 
+The files related to the XHAIL code used in the experiments are: 
 
-* fifteenth_approx.lp: that contains the XHAIL code of the scenario B.
-* real_events.pdf: a graph that shows the low-level events contained in the narrative of the scenario B.
+* fifteenth_approx.lp: that contains the XHAIL code of the Scenario B.
+* ninth_approx.lp: that contains the XHAIL code of the Scenario A.
+
+Both files contain: the narrative, the Event Calculus dialects and the examples of high-level fluents used to acquire knowledge. 
 
 Besides, it can be also find graphs that show the events and fluents presents in the narrative of the examples. The experiments shown in this entry are wide than the ones explained in the paper sent to ILP 2016. The paper only contains the experiments with the tool _i1_ during the first clip_object sequence. However, this entry shows the experiments done with both tools (_i1_ and _i2_) in a complete sequence: the tool _i1_ takes one bead from bin _g1_ and leaves it in the second bin _g2_ and, then, the second tool _i2_ takes that bead from the second bin _g2_ and leaves it in the first bin. This full sequence can be observed as high-level fluents in blue in the graphs real_fluent_graph.pdf (for Scenario A -see Figure 1-) and synthetic_fluents.pdf (for Scenario B -see Figure 2-).
 
