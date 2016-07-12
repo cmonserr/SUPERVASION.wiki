@@ -5,8 +5,8 @@ In this GitHub entry, we present some features related to the work sent to the I
 
 The files related to the XHAIL code used in the experiments are: 
 
-* fifteenth_approx.lp: that contains the XHAIL code of the Scenario B.
-* ninth_approx.lp: that contains the XHAIL code of the Scenario A.
+* Scenario A.lp: that contains the XHAIL code of the Scenario A.
+* Scenario B.lp: that contains the XHAIL code of the Scenario B.
 
 Both files contain: the narrative, the Event Calculus dialects and the examples of high-level fluents used to acquire knowledge. 
 
