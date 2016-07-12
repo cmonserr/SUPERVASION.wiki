@@ -52,15 +52,9 @@ If we apply these new rules learned from Scenario A to detect high-level fluente
 ![Scenario B with band detection and acquired knowledge supervised by experts](https://github.com/cmonserr/SUPERVASION/blob/master/figures/Scenario_B_detect_modif.png)
 _Figure 5.- Initial and ending points of the fluent clip object/2. This are the same graph as the one shown in Figure 4. Nevertheless, in this case, the acquired knowledge modified by the experts are used instead. As can be seen, both endings of the high-level fluents clip_object/2 are detected (they are inside of the corresponding temporal windows)._
 
+In addition, the rules modified by the experts are very similar than the rules learned by the system in the Scenario B. In fact, they can be generalised as:
 
-3.- real_fluent_graph.pdf: a graph that shows the low-level fluents (in black) and high-level fluents (blue) contained in the narrative and the examples provided in scenario B.
+initiatesF(clip_object(V1,V2,V3,V4),V5):-holdsAt(in5(V1,V3),V5),instrument(V1),target(V3),time(V5).
+terminatesF(clip_object(V1,V2,V3,V4),V5):-holdsAt(in5(V1,V4),V5), instrument(V1), targetf(V4), time(V5).
 
-4.- real_fluent_graph_detect.pdf: a graph that shows the vertical bands that are the temporal windows for the initiatesF/2 (the left one in each high-level fluent) and for the terminatesF/2 (the right one in each high-level fluent) obtained from the rules learned in scenario A.
-
-5.- synthetic_events.pdf: a graph that shows the low-level events contained in the narrative of the scenario A.
-
-6.- synthetic_fluents.pdf: a graph that shows the low-level fluents (in black) and high-level fluents (blue) contained in the narrative and the examples provided in scenario A.
-
-7- synthetic_fluents_detect.pdf: a graph that show the vertical bands that are the temporal windows for the initiatesF/2 (the left one in each high-level fluent) and for the terminatesF/2 (the right one in each high-level fluent) obtained from the rules learned in scenario B.
-
-8.- synthetic_fluents_detect_mod.pdf: the same graph that synthetic_fluents_detect.pdf shows but removing the presence of the tool i1 from bin g2 in the rules learned from scenario B. This rule modification has suggested by experts and demonstrates the easy supervision of the learning and ease modification of the fules learned. Modification done by experts without deep knowledge in computer programming.
+These are the rules that can be obtained if we take all the examples together and try to learn general rules for initiatesF/2 and terminatesF/2 using XHAIL. To do that, it is compulsory the use of weight in the hypothesis bias in order to avoid that the overfitting to the examples prevents obtaining an answer.
