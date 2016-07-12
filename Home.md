@@ -52,7 +52,7 @@ If we apply these new rules learned from Scenario A to detect high-level fluente
 ![Scenario B with band detection and acquired knowledge supervised by experts](https://github.com/cmonserr/SUPERVASION/blob/master/figures/Scenario_B_detect_modif.png)
 _Figure 5.- Initial and ending points of the fluent clip object/2. This are the same graph as the one shown in Figure 4. Nevertheless, in this case, the acquired knowledge modified by the experts are used instead. As can be seen, both endings of the high-level fluents clip_object/2 are detected (they are inside of the corresponding temporal windows)._
 
-In addition, the rules modified by the experts are very similar than the rules learned by the system in the Scenario B. In fact, they can be generalised as:
+In addition, the rules modified by the experts are very similar to the rules learned by the system in the Scenario B. In fact, they can be generalised as:
 
 initiatesF(clip_object(V1,V2,V3,V4),V5):-holdsAt(in5(V1,V3),V5),instrument(V1),target(V3),time(V5).
 terminatesF(clip_object(V1,V2,V3,V4),V5):-holdsAt(in5(V1,V4),V5), instrument(V1), targetf(V4), time(V5).
