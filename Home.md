@@ -50,7 +50,7 @@ As Figure 4 shows, the initiatesF(clip_object(i2,o1),T) is not detected in Scena
 If we apply these new rules learned from Scenario A to detect high-level fluentes in the Scenario B, we obtain:
 
 ![Scenario B with band detection and acquired knowledge supervised by experts](https://github.com/cmonserr/SUPERVASION/blob/master/figures/Scenario_B_detect_modif.png)
-_Figure 5.- Initial and ending points of the fluent clip object/2. This is the same graph as the one shown in Figure 4. Nevertheless, in this case, the acquired knowledge modified by the experts are used instead. As can be seen, both endings of the high-level fluents clip_object/2 are detected: they are inside of the corresponding temporal windows._
+_Figure 5.- Initial and ending points of the fluent clip object/2. This is the same graph as the one shown in Figure 4. Nevertheless, in this case, the acquired knowledge modified by the experts is used instead. As can be seen, both endings of the high-level fluents clip_object/2 are detected: they are inside of the corresponding temporal windows._
 
 In addition, the rules modified by the experts are very similar to the rules learned by the system in the Scenario B. In fact, they can be generalised as:
 
