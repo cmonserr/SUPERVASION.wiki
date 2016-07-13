@@ -54,9 +54,9 @@ _Figure 5.- Initial and ending points of the fluent clip object/2. This is the s
 
 In addition, the rules modified by the experts are very similar to the rules learned by the system in the Scenario B. In fact, they can be generalised as:
 
-    initiatesF(clip_object(V1,V2,V3,V4),V5):-holdsAt(in5(V1,V3),V5), instrument(V1), 
+    initiatesF(clip_object(V1,V2),V5):-holdsAt(in5(V1,V3),V5), instrument(V1), 
          target(V3), time(V5).
-    terminatesF(clip_object(V1,V2,V3,V4),V5):-holdsAt(in5(V1,V4),V5), instrument(V1), 
-         targetf(V4), time(V5).
+    terminatesF(clip_object(V1,V2),V5):-holdsAt(in5(V1,V3),V5), instrument(V1), 
+         target(V3), time(V5).
 
 These are the rules that can be obtained if we take all the examples together and try to learn general rules for initiatesF/2 and terminatesF/2 using XHAIL. To do that, it is compulsory the use of weights in the examples in order to avoid the overfitting to them that prevents obtaining an answer.
