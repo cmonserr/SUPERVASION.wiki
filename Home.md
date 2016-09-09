@@ -30,7 +30,7 @@ On the other hand, from Scenario B, the knowledge acquisition process learned th
     initiatesF(clip_object(i1,o1),T) :- holdsAt(in5(i1,g1),T), not holdsAt(towards(i1,g1),T).
     terminatesF(clip_object(i1,o1),T) :- holdsAt(in5(i1,g2),T), not holdsAt(towards(i1,g2),T).
     initiatesF(clip_object(i2,o1),T) :- holdsAt(in5(i2,g2),I1), holdsAt(in5(i1,g2),T), 
-	not holdsAt(towards(i1,none),T), not holdsAt(towards(i2,none),T).
+         not holdsAt(towards(i1,none),T), not holdsAt(towards(i2,none),T).
     terminatesF(clip_object(i2,o1),T) :- holdsAt(in5(i2,g1),T), not holdsAt(towards(i2,none),T).
 
 If we apply the rules learned in Scenario B to recognise high level fluents in Scenario A we obtain:
