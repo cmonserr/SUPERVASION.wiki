@@ -20,17 +20,18 @@ _Figure 2.- Low-level (in black) and high-level (in blue) fluents of Scenario B.
 
 From Scenario A, the knowledge acquisition process learned the initiatesF/2 and terminatesF/2 as:
 
-    initiatesF(clip_object(i1,o1),V1):-holdsAt(in5(i1,g1),V1),time(V1).
-    terminatesF(clip_object(i1,o1),V1):-holdsAt(in5(i1,g2),V1),time(V1).
-    initiatesF(clip_object(i2,o1),V1):-holdsAt(in5(i1,g2),V1),holdsAt(in5(i2,g2),V1),time(V1).
-    terminatesF(clip_object(i2,o1),V1):-holdsAt(in5(i2,g1),V1),time(V1).
+    initiatesF(clip_object(i1,o1),T) :- holdsAt(open(i1),T), holdsAt(in5(i1,g1),T).
+    terminatesF(clip_object(i1,o1),T) :- holdsAt(waiting(i1),T), holdsAt(in5(i1,g2),T).
+    initiatesF(clip_object(i2,o1),T) :- holdsAt(open(i2),T), holdsAt(in5(i2,g2),T).
+    terminatesF(clip_object(i2,o1),T) :- holdsAt(waiting(i2),T), holdsAt(in5(i2,g1),T).
 
 On the other hand, from Scenario B, the knowledge acquisition process learned the initiatesF/2 and terminatesF/2 of the high-level fluents as:
 
-    initiatesF(clip_object(i1,o1),V1):-holdsAt(in5(i1,g1),V1),time(V1).
-    terminatesF(clip_object(i1,o1),V1):-holdsAt(in5(i1,g2),V1),time(V1).
-    initiatesF(clip_object(i2,o1),V1):-holdsAt(in5(i2,g2),V1),time(V1).
-    terminatesF(clip_object(i2,o1),V1):-holdsAt(in5(i2,g1),V1),time(V1).
+    initiatesF(clip_object(i1,o1),T) :- holdsAt(in5(i1,g1),T), not holdsAt(towards(i1,g1),T).
+    terminatesF(clip_object(i1,o1),T) :- holdsAt(in5(i1,g2),T), not holdsAt(towards(i1,g2),T).
+    initiatesF(clip_object(i2,o1),T) :- holdsAt(in5(i2,g2),I1), holdsAt(in5(i1,g2),T), 
+	not holdsAt(towards(i1,none),T), not holdsAt(towards(i2,none),T).
+    terminatesF(clip_object(i2,o1),T) :- holdsAt(in5(i2,g1),T), not holdsAt(towards(i2,none),T).
 
 If we apply the rules learned in Scenario B to recognise high level fluents in Scenario A we obtain:
 
@@ -44,8 +45,11 @@ _Figure 4.- Initial and ending points of the fluent clip object/2 (vertical red 
 
 As Figure 4 shows, the initiatesF(clip_object(i2,o1),T) is not detected in Scenario B using the knowledge acquired in Scenario A. This is because the initiatesF/2 learned in Scenario A requieres that the tool _i1_ is present in bin _g2_ (in5(i1,g2)) meanwhile tool _i2_ is picking up the bead _o1_ from the bin _g2_. Something that does not happen in Scenario B where the execution is "cleaner". Asked the expert on the subject, they assert that this circumstance is not usual (this happens because in the Scenario A tool _i1_ is helping tool _i2_ to pick up the bead). If we remove the mentioned requirement, the new learned rules are:
 
-    initiatesF(clip_object(i2,o1,g2,g1),V1):-holdsAt(in5(i2,g2),V1),time(V1).
-    terminatesF(clip_object(i2,o1,g2,g1),V1):-holdsAt(in5(i2,g1),V1),time(V1).
+    initiatesF(clip_object(i1,o1),T) :- holdsAt(in5(i1,g1),T), not holdsAt(towards(i1,g1),T).
+    terminatesF(clip_object(i1,o1),T) :- holdsAt(in5(i1,g2),T), not holdsAt(towards(i1,g2),T).
+    initiatesF(clip_object(i2,o1),T) :- holdsAt(in5(i2,g2),I1), not holdsAt(towards(i1,none),T),         
+         not  holdsAt(towards(i2,none),T).
+    terminatesF(clip_object(i2,o1),T) :- holdsAt(in5(i2,g1),T), not holdsAt(towards(i2,none),T).
 
 If we apply these new rules learned from Scenario A to detect high-level fluentes in the Scenario B, we obtain:
 
