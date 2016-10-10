@@ -20,18 +20,18 @@ _Figure 2.- Low-level (in black) and high-level (in blue) fluents of Scenario B.
 
 From Scenario A, the knowledge acquisition process learned the initiatesF/2 and terminatesF/2 as:
 
-    initiatesF(clip_object(i1,o1),T) :- holdsAt(open(i1),T), holdsAt(in5(i1,g1),T).
-    terminatesF(clip_object(i1,o1),T) :- holdsAt(waiting(i1),T), holdsAt(in5(i1,g2),T).
-    initiatesF(clip_object(i2,o1),T) :- holdsAt(open(i2),T), holdsAt(in5(i2,g2),T).
-    terminatesF(clip_object(i2,o1),T) :- holdsAt(waiting(i2),T), holdsAt(in5(i2,g1),T).
-
-On the other hand, from Scenario B, the knowledge acquisition process learned the initiatesF/2 and terminatesF/2 of the high-level fluents as:
-
     initiatesF(clip_object(i1,o1),T) :- holdsAt(in5(i1,g1),T), not holdsAt(towards(i1,g1),T).
     terminatesF(clip_object(i1,o1),T) :- holdsAt(in5(i1,g2),T), not holdsAt(towards(i1,g2),T).
     initiatesF(clip_object(i2,o1),T) :- holdsAt(in5(i2,g2),I1), holdsAt(in5(i1,g2),T), 
          not holdsAt(towards(i1,none),T), not holdsAt(towards(i2,none),T).
     terminatesF(clip_object(i2,o1),T) :- holdsAt(in5(i2,g1),T), not holdsAt(towards(i2,none),T).
+
+On the other hand, from Scenario B, the knowledge acquisition process learned the initiatesF/2 and terminatesF/2 of the high-level fluents as:
+
+    initiatesF(clip_object(i1,o1),T) :- holdsAt(open(i1),T), holdsAt(in5(i1,g1),T).
+    terminatesF(clip_object(i1,o1),T) :- holdsAt(waiting(i1),T), holdsAt(in5(i1,g2),T).
+    initiatesF(clip_object(i2,o1),T) :- holdsAt(open(i2),T), holdsAt(in5(i2,g2),T).
+    terminatesF(clip_object(i2,o1),T) :- holdsAt(waiting(i2),T), holdsAt(in5(i2,g1),T).
 
 If we apply the rules learned in Scenario B to recognise high level fluents in Scenario A we obtain:
 
